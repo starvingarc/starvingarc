@@ -7,8 +7,12 @@
 
 </div>
 
-I’m a Master’s student at ION, graduating soon, with a life science background. These days, I’m especially curious about AI and agents, and I’m still learning how they can help ideas become small, usable prototypes. 🌱
+🌱 I’m a Master’s student at ION, graduating soon, with a life science background.
 
-I also enjoy playing and making games 🎮; they give me another way to think about interaction, rules, and feedback. Always happy to learn from thoughtful conversations and small collaborations.
+- I’m curious about AI and agents.
+- I’m still learning through small experiments and prototypes.
+- I enjoy playing and making games. 🎮
+- Games help me think about interaction, rules, and feedback.
+- Always happy to learn from thoughtful conversations and small collaborations.
 
 Contact: [yxw391588@gmail.com](mailto:yxw391588@gmail.com)
