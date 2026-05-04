@@ -11,7 +11,7 @@
 
 - I’m curious about AI and agents.
 - I’m still learning through small experiments and prototypes.
-- I enjoy playing and making games. 🎮
+- 🎮 I enjoy playing and making games.
 - Games help me think about interaction, rules, and feedback.
 - Always happy to learn from thoughtful conversations and small collaborations.
 
