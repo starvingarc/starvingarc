@@ -7,13 +7,12 @@
 
 </div>
 
-🌱 I’m a Master’s student at ION, graduating soon, with a background in life sciences.
+🌱 I’m curious about intelligence, how it emerges, how it learns, and how we might build it.
 
-I’m curious about AI, agents, and the ways they might connect with research, creativity, and everyday tools.  
-Most of my projects are small experiments I make for fun — driven by curiosity, exploration, and the simple joy of trying things out.
+I enjoy turning ideas into things I can experiment with. Some grow into tools for scientific research, while others are little projects I build simply because they sound fun.
 
-- Interested in AI agents, life science ideas, and creative tools.
-- Building small prototypes to explore questions I find interesting.
-- 🎮 I also like playing games, making small games, and thinking about interactive systems.
+- 🧠 Exploring AI agents, world models, and learning from experience.
+- 🔬 Building tools that bring AI closer to scientific discovery.
+- 🎮 Playing games, making games, and exploring how agents can learn to play them.
 
-Always happy to learn from thoughtful conversations, experiments, and collaborations.
+Always happy to exchange ideas, try something new, or build something together.
